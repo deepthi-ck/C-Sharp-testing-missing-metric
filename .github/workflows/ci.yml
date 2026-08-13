@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        dotnet: ["8.0.x", "9.0.x", "10.0.x"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: ${{ matrix.dotnet }}
+      - name: Restore and test modern projects
+        run: |
+          dotnet test tests/CSharpTesting.UnitTests/CSharpTesting.UnitTests.csproj --configuration Release
+          dotnet test tests/CSharpTesting.IntegrationTests/CSharpTesting.IntegrationTests.csproj --configuration Release
+          dotnet test tests/CSharpTesting.SecurityTests/CSharpTesting.SecurityTests.csproj --configuration Release
+          dotnet test tests/CSharpTesting.PerformanceTests/CSharpTesting.PerformanceTests.csproj --configuration Release
+          dotnet test tests/CSharpTesting.FunctionalTests/CSharpTesting.FunctionalTests.csproj --configuration Release
+      - name: Multi-target Domain (net6-net10)
+        if: matrix.dotnet == '10.0.x'
+        run: dotnet build src/CSharpTesting.Domain/CSharpTesting.Domain.csproj --configuration Release

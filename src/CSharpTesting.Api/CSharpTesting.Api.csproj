@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>CSharpTesting.Api</RootNamespace>
+    <AssemblyName>CSharpTesting.Api</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CSharpTesting.Application\CSharpTesting.Application.csproj" />
+    <ProjectReference Include="..\CSharpTesting.Infrastructure\CSharpTesting.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>7.3</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <RootNamespace>CSharpTesting.Legacy.Net472</RootNamespace>
+    <AssemblyName>CSharpTesting.Legacy.Net472</AssemblyName>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>CSharpTesting.Performance</RootNamespace>
+    <AssemblyName>CSharpTesting.Performance</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CSharpTesting.Application\CSharpTesting.Application.csproj" />
+    <ProjectReference Include="..\CSharpTesting.Domain\CSharpTesting.Domain.csproj" />
+  </ItemGroup>
+</Project>

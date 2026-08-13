@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net45</TargetFramework>
+    <LangVersion>5</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <RootNamespace>CSharpTesting.Legacy.Net45</RootNamespace>
+    <AssemblyName>CSharpTesting.Legacy.Net45</AssemblyName>
+  </PropertyGroup>
+</Project>

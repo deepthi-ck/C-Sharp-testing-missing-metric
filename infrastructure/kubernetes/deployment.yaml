@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: csharptesting
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: csharptesting
+  template:
+    metadata:
+      labels:
+        app: csharptesting
+    spec:
+      containers:
+        - name: api
+          image: csharptesting:local
+          ports:
+            - containerPort: 8080
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            runAsNonRoot: true

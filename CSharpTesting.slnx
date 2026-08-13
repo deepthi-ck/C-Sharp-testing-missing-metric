@@ -1,0 +1,26 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CSharpTesting.Api/CSharpTesting.Api.csproj" />
+    <Project Path="src/CSharpTesting.Application/CSharpTesting.Application.csproj" />
+    <Project Path="src/CSharpTesting.Domain/CSharpTesting.Domain.csproj" />
+    <Project Path="src/CSharpTesting.Infrastructure/CSharpTesting.Infrastructure.csproj" />
+    <Project Path="src/CSharpTesting.Performance/CSharpTesting.Performance.csproj" />
+  </Folder>
+  <Folder Name="/src/CSharpTesting.Legacy/" />
+  <Folder Name="/src/CSharpTesting.Legacy/Net45/">
+    <Project Path="src/CSharpTesting.Legacy/Net45/CSharpTesting.Legacy.Net45.csproj" />
+  </Folder>
+  <Folder Name="/src/CSharpTesting.Legacy/Net472/">
+    <Project Path="src/CSharpTesting.Legacy/Net472/CSharpTesting.Legacy.Net472.csproj" />
+  </Folder>
+  <Folder Name="/src/CSharpTesting.Legacy/Net48/">
+    <Project Path="src/CSharpTesting.Legacy/Net48/CSharpTesting.Legacy.Net48.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CSharpTesting.FunctionalTests/CSharpTesting.FunctionalTests.csproj" />
+    <Project Path="tests/CSharpTesting.IntegrationTests/CSharpTesting.IntegrationTests.csproj" />
+    <Project Path="tests/CSharpTesting.PerformanceTests/CSharpTesting.PerformanceTests.csproj" />
+    <Project Path="tests/CSharpTesting.SecurityTests/CSharpTesting.SecurityTests.csproj" />
+    <Project Path="tests/CSharpTesting.UnitTests/CSharpTesting.UnitTests.csproj" />
+  </Folder>
+</Solution>
